@@ -1,0 +1,12 @@
+{
+  "eyebrow": "Co je InfraShape",
+  "title": "Pět technologií,",
+  "accent": "jeden trénink",
+  "slides": [
+    { "title": "InfraShape", "accent": "Horizontal", "text": "Kolo vleže, které šetří klouby i páteř a spaluje za vás.", "image": "/img/device.webp", "alt": "Přístroj InfraShape Horizontal" },
+    { "title": "Infračervené", "accent": "záření", "text": "Hluboce prohřeje tkáně, urychlí metabolismus a podpoří spalování tuků.", "image": "/img/hero.webp", "alt": "Infračervené světlo v kabině přístroje" },
+    { "title": "Vakuová", "accent": "masáž", "text": "Bojuje s celulitidou, zlepšuje krevní oběh a zpevňuje pokožku.", "image": "/img/studio.png", "alt": "Studio InfraShape Brno" },
+    { "title": "Péče o pleť", "accent": "a relax", "text": "Kolagenové lampy, LED terapie a aromaterapie. A k tomu váš oblíbený seriál.", "image": "/img/nahled.png", "alt": "Relaxace během tréninku" },
+    { "title": "EMS", "accent": "trénink", "text": "20 minut a až 95 % svalových vláken najednou — bez těžkých činek.", "image": "/img/story-bg.webp", "alt": "InfraShape Brno" }
+  ]
+}

@@ -1,0 +1,20 @@
+---
+layout: base.njk
+title: Blog — InfraShape Brno
+description: Tipy k hubnutí, formování postavy a tréninku na InfraShape Horizontal od studia InfraShape Brno.
+permalink: /blog/
+---
+  <main class="blog-page">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Blog</span>
+        <h1>Z našeho <em>blogu</em></h1>
+      </div>
+      {%- if collections.posts.length %}
+      {%- set posts = collections.posts %}
+      {% include "post-cards.njk" %}
+      {%- else %}
+      <p class="blog-empty">První články připravujeme. Zatím nás sledujte na <a href="{{ site.instagram }}" target="_blank" rel="noopener noreferrer">Instagramu</a>.</p>
+      {%- endif %}
+    </div>
+  </main>

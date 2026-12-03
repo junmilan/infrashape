@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { shouldShowPromo, markPromoSeen, PROMO_KEY, PROMO_CODE } from '../js/popup-logic.js';
+import { shouldShowPromo, markPromoSeen, PROMO_KEY, PROMO_CODE } from '../src/js/popup-logic.js';
 
 const memoryStorage = () => {
   const m = new Map();

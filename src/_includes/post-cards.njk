@@ -1,0 +1,18 @@
+<div class="post-grid">
+  {%- for post in posts %}
+  <article class="post-card" data-reveal>
+    <a href="{{ post.url }}" class="post-card-link">
+      {%- if post.data.image %}
+      <img src="{{ post.data.image }}" alt="" loading="lazy" />
+      {%- else %}
+      <span class="post-card-placeholder" aria-hidden="true"></span>
+      {%- endif %}
+      <div class="post-card-body">
+        <time datetime="{{ post.date | isoDate }}">{{ post.date | czDate }}</time>
+        <h3>{{ post.data.title }}</h3>
+        {%- if post.data.description %}<p>{{ post.data.description }}</p>{% endif %}
+      </div>
+    </a>
+  </article>
+  {%- endfor %}
+</div>

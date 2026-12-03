@@ -1,0 +1,15 @@
+{
+  "eyebrow": "FAQ",
+  "title": "Časté",
+  "accent": "dotazy",
+  "items": [
+    { "question": "Proč si vybrat právě InfraShape Brno?", "answer": "Nabízíme kombinaci nejmodernějších technologií pod jednou střechou. Pokud hledáte způsob, jak efektivně zhubnout bez hladovění a přetěžování kloubů, u nás dostanete přesně to, co si zasloužíte." },
+    { "question": "Jak probíhá trénink na InfraShape Horizontal?", "answer": "Lehnete si do přístroje a v klidném tempu šlapete, zatímco přístroj kombinuje vakuovou masáž, infračervené světlo, kolagenové lampy, LED terapii a aromaterapii. Během tréninku můžete sledovat seriál nebo poslouchat hudbu." },
+    { "question": "Za jak dlouho uvidím výsledky?", "answer": "První pocit lehčích nohou a zpevnění těla zaznamenáte už po 2 až 3 týdnech pravidelného cvičení." },
+    { "question": "Co když jsem dlouho nesportoval(a)?", "answer": "Nevadí. Naše procedury zvládnou naprostí začátečníci i zaneprázdnění lidé. Cvičíte v pohodlné horizontální poloze vlastním tempem." },
+    { "question": "Jak dlouho trénink trvá a kolik stojí?", "answer": "Trénink InfraShape trvá 30 minut (490 Kč) nebo 60 minut (790 Kč), EMS trénink 20 minut. Aktuální ceny najdete v sekci [Ceník](#pricing)." },
+    { "question": "Jak se objednám?", "answer": "Nejjednodušeji online přes [Reservio](https://infrashape-brno.reservio.com), kde vidíte volné termíny. Můžete nám také zavolat na [+420 773 938 966](tel:+420773938966)." },
+    { "question": "Kdy máte otevřeno?", "answer": "Studio funguje na základě rezervací každý den od 7:00 do 21:00." },
+    { "question": "Je trénink vhodný pro každého?", "answer": "Před první návštěvou si prosím pečlivě projděte [kontraindikace](/kontraindikace.html). Pokud si nejste jistí, zda je pro vás trénink vhodný, poraďte se se svým lékařem nebo nám zavolejte." }
+  ]
+}

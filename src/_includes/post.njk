@@ -1,0 +1,23 @@
+---
+layout: base.njk
+---
+  <main class="blog-page">
+    <article class="container post">
+      <header class="post-head">
+        <a href="/blog/" class="post-back">← Blog</a>
+        <time datetime="{{ page.date | isoDate }}">{{ page.date | czDate }}</time>
+        <h1>{{ title }}</h1>
+        {%- if description %}<p class="post-lead">{{ description }}</p>{% endif %}
+      </header>
+      {%- if image %}
+      <img class="post-cover" src="{{ image }}" alt="{{ imageAlt or '' }}" />
+      {%- endif %}
+      <div class="post-body">
+        {{ content | safe }}
+      </div>
+      <footer class="post-foot">
+        <a href="/blog/" class="btn btn-ghost">Další články</a>
+        <a href="{{ site.reservio }}" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Rezervovat trénink</a>
+      </footer>
+    </article>
+  </main>

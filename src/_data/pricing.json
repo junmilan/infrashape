@@ -1,0 +1,10 @@
+{
+  "eyebrow": "Ceník",
+  "title": "Investice",
+  "accent": "do sebe",
+  "items": [
+    { "name": "InfraShape", "duration": "30 minut", "price": "490 Kč", "link": "https://infrashape-brno.reservio.com/services/b8f32358-956e-4550-852f-75821f2d2683" },
+    { "name": "InfraShape", "duration": "60 minut", "price": "790 Kč", "link": "https://infrashape-brno.reservio.com/services/922b59d6-4914-45c3-ac5c-2c4e66e24cda" },
+    { "name": "EMS trénink", "duration": "20 minut", "price": "", "link": "" }
+  ]
+}

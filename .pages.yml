@@ -1,0 +1,221 @@
+# Administrace webu přes Pages CMS (app.pagescms.org).
+# Každá položka = jedna sekce v levém menu; uložení = commit do GitHubu = nový deploy na Vercelu.
+
+media:
+  - name: images
+    label: Fotky
+    input: src/img
+    output: /img
+  - name: videos
+    label: Videa
+    input: src/media
+    output: /media
+    extensions: [mp4]
+
+content:
+  - name: blog
+    label: Blog
+    type: collection
+    path: src/blog
+    filename: '{year}-{month}-{day}-{primary}.md'
+    view:
+      fields: [title, date, draft]
+      primary: title
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Název článku, type: string, required: true }
+      - { name: date, label: Datum, type: date, required: true }
+      - { name: description, label: Perex (krátký úvod do výpisu), type: text }
+      - { name: image, label: Úvodní fotka, type: image }
+      - { name: imageAlt, label: Popis fotky (pro nevidomé a Google), type: string }
+      - { name: draft, label: Koncept (nezveřejňovat), type: boolean, default: false }
+      - { name: body, label: Text článku, type: rich-text }
+
+  - name: home
+    label: Úvod, Proč, Kdo jsme, Kontakt
+    type: file
+    path: src/_data/home.json
+    fields:
+      - name: meta
+        label: Google (titulek a popis stránky)
+        type: object
+        fields:
+          - { name: title, label: Titulek, type: string }
+          - { name: description, label: Popis, type: text }
+      - name: hero
+        label: Úvod (horní část)
+        type: object
+        fields:
+          - { name: eyebrow, label: Drobný nadpis, type: string }
+          - { name: title, label: Nadpis, type: string }
+          - { name: accent, label: Nadpis – růžová kurzíva, type: string }
+          - { name: text, label: Text, type: text }
+          - { name: image, label: Fotka, type: image }
+          - { name: imageAlt, label: Popis fotky, type: string }
+      - name: reviews
+        label: Recenze
+        type: object
+        fields:
+          - { name: score, label: Hodnocení (např. 4,97), type: string }
+          - { name: text, label: Text pod hodnocením, type: string }
+          - name: quotes
+            label: Citace
+            type: object
+            list: true
+            fields:
+              - { name: text, label: Citace, type: string }
+              - { name: name, label: Jméno, type: string }
+      - name: why
+        label: Proč InfraShape
+        type: object
+        fields:
+          - { name: eyebrow, label: Drobný nadpis, type: string }
+          - { name: title, label: Nadpis, type: string }
+          - { name: accent, label: Nadpis – růžová kurzíva, type: string }
+          - { name: paragraphs, label: Odstavce, type: text, list: true }
+          - name: facts
+            label: Čísla
+            type: object
+            list: true
+            fields:
+              - { name: value, label: Číslo, type: string }
+              - { name: label, label: Popisek, type: string }
+          - { name: quote, label: Citát pod sekcí, type: text }
+      - name: about
+        label: Kdo jsme
+        type: object
+        fields:
+          - { name: eyebrow, label: Drobný nadpis, type: string }
+          - { name: title, label: Nadpis, type: string }
+          - { name: accent, label: Nadpis – růžová kurzíva, type: string }
+          - { name: paragraphs, label: Odstavce, type: text, list: true }
+          - { name: quote, label: Citát, type: text }
+          - { name: founderName, label: Jméno zakladatelky, type: string }
+          - { name: founderRole, label: Funkce, type: string }
+          - { name: founderPhoto, label: Fotka zakladatelky, type: image }
+          - { name: videoPoster, label: Náhled videa, type: image }
+      - name: calculator
+        label: Kalkulačka (nadpis)
+        type: object
+        fields:
+          - { name: eyebrow, label: Drobný nadpis, type: string }
+          - { name: title, label: Nadpis, type: string }
+          - { name: accent, label: Nadpis – růžová kurzíva, type: string }
+          - { name: text, label: Text, type: text }
+      - name: contact
+        label: Kontakt (patička)
+        type: object
+        fields:
+          - { name: eyebrow, label: Drobný nadpis, type: string }
+          - { name: title, label: Nadpis, type: string }
+          - { name: accent, label: Nadpis – růžová kurzíva, type: string }
+          - { name: note, label: Poznámka u tlačítka, type: rich-text, options: { media: false } }
+
+  - name: story
+    label: Co je InfraShape (snímky)
+    type: file
+    path: src/_data/story.json
+    fields:
+      - { name: eyebrow, label: Drobný nadpis, type: string }
+      - { name: title, label: Nadpis, type: string }
+      - { name: accent, label: Nadpis – růžová kurzíva, type: string }
+      - name: slides
+        label: Snímky
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Nadpis, type: string }
+          - { name: accent, label: Nadpis – růžová kurzíva, type: string }
+          - { name: text, label: Text, type: text }
+          - { name: image, label: Fotka, type: image }
+          - { name: alt, label: Popis fotky, type: string }
+
+  - name: pricing
+    label: Ceník
+    type: file
+    path: src/_data/pricing.json
+    fields:
+      - { name: eyebrow, label: Drobný nadpis, type: string }
+      - { name: title, label: Nadpis, type: string }
+      - { name: accent, label: Nadpis – růžová kurzíva, type: string }
+      - name: items
+        label: Služby
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Služba, type: string }
+          - { name: duration, label: Délka, type: string }
+          - { name: price, label: Cena (prázdné = „Cena brzy“), type: string }
+          - { name: link, label: Odkaz na rezervaci v Reserviu, type: string }
+
+  - name: directions
+    label: Jak se k nám dostat
+    type: file
+    path: src/_data/directions.json
+    fields:
+      - { name: eyebrow, label: Drobný nadpis, type: string }
+      - { name: title, label: Nadpis, type: string }
+      - { name: accent, label: Nadpis – růžová kurzíva, type: string }
+      - { name: text, label: Text, type: text }
+      - name: routes
+        label: Trasy s videem
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Nadpis, type: string }
+          - { name: text, label: Text, type: text }
+          - { name: poster, label: Náhledová fotka, type: image }
+          - name: video
+            label: Video (MP4, bez zvuku; prázdné = „Video brzy“)
+            type: file
+            options: { media: videos, extensions: [mp4] }
+      - name: tips
+        label: Tipy na cestu
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Způsob (MHD, Autem…), type: string }
+          - { name: text, label: Text, type: text }
+
+  - name: faq
+    label: Časté dotazy
+    type: file
+    path: src/_data/faq.json
+    fields:
+      - { name: eyebrow, label: Drobný nadpis, type: string }
+      - { name: title, label: Nadpis, type: string }
+      - { name: accent, label: Nadpis – růžová kurzíva, type: string }
+      - name: items
+        label: Dotazy
+        type: object
+        list: true
+        fields:
+          - { name: question, label: Otázka, type: string }
+          - { name: answer, label: Odpověď, type: rich-text, options: { media: false } }
+
+  - name: promo
+    label: Lekce zdarma (vyskakovací okno)
+    type: file
+    path: src/_data/promo.json
+    fields:
+      - { name: enabled, label: Zobrazovat, type: boolean }
+      - { name: eyebrow, label: Drobný nadpis, type: string }
+      - { name: title, label: Nadpis, type: string }
+      - { name: accent, label: Nadpis – růžová kurzíva, type: string }
+      - { name: text, label: Text, type: text }
+      - { name: code, label: Slevový kód z Reservia, type: string }
+
+  - name: site
+    label: Kontakty a odkazy
+    type: file
+    path: src/_data/site.json
+    fields:
+      - { name: url, label: Adresa webu (neměnit bez domluvy), type: string }
+      - { name: address, label: Adresa studia, type: string }
+      - { name: phone, label: Telefon, type: string }
+      - { name: email, label: E-mail, type: string }
+      - { name: reservio, label: Odkaz na Reservio, type: string }
+      - { name: reviewsUrl, label: Odkaz na recenze, type: string }
+      - { name: instagram, label: Instagram, type: string }
+      - { name: instagramHandle, label: Instagram přezdívka, type: string }
+      - { name: facebook, label: Facebook, type: string }

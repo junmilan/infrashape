@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { panelIndex, scrollProgress } from '../js/story-logic.js';
+import { panelIndex, scrollProgress } from '../src/js/story-logic.js';
 
 test('panelIndex splits progress evenly across panels', () => {
   assert.equal(panelIndex(0, 5), 0);

@@ -1,0 +1,2 @@
+{# Nadpis z dat: "title" + zvýrazněná část "accent" kurzívou. #}
+{% macro hl(d) %}{{ d.title }}{% if d.accent %} <em>{{ d.accent }}</em>{% endif %}{% endmacro %}

@@ -1,0 +1,14 @@
+{
+  "name": "infrashape",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve --port=8770",
+    "test": "eleventy && node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "markdown-it": "^14.3.3"
+  }
+}

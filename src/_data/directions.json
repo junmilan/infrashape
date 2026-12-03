@@ -1,0 +1,16 @@
+{
+  "eyebrow": "Jak se k nám dostat",
+  "title": "Studio v",
+  "accent": "srdci Brna",
+  "text": "Masarykova 2 — pár minut od hlavního nádraží i náměstí Svobody.",
+  "routes": [
+    { "title": "Od hlavního nádraží", "text": "Pár minut pěšky po Masarykově ulici.", "poster": "/img/poster-1.webp", "video": "" },
+    { "title": "Od náměstí Svobody", "text": "Kousek dolů směrem k nádraží.", "poster": "/img/poster-2.webp", "video": "" },
+    { "title": "Z parkovacího domu", "text": "Masarykova je pěší zóna — zaparkujte v centru a dojděte pěšky.", "poster": "/img/poster-3.webp", "video": "" }
+  ],
+  "tips": [
+    { "label": "MHD", "text": "pár minut pěšky od hlavního nádraží, tramvajové zastávky jsou hned za rohem." },
+    { "label": "Autem", "text": "Masarykova je pěší zóna, doporučujeme zaparkovat v některém z blízkých parkovacích domů v centru." },
+    { "label": "Pěšky", "text": "kousek od náměstí Svobody." }
+  ]
+}

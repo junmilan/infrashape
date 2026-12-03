@@ -11,7 +11,9 @@ if (promo) {
   const copyLabel = copyBtn.textContent;
   let returnFocus = null;
   let lenisWasStopped = false;
-  codeEl.textContent = PROMO_CODE;
+  // Kód je v HTML z CMS (data-code); PROMO_CODE jen jako záloha.
+  const code = codeEl.dataset.code || PROMO_CODE;
+  codeEl.textContent = code;
 
   const focusables = () => [...promo.querySelectorAll('button, a[href]')];
 
@@ -37,7 +39,7 @@ if (promo) {
 
   async function copy() {
     try {
-      await navigator.clipboard.writeText(PROMO_CODE);
+      await navigator.clipboard.writeText(code);
     } catch {
       const range = document.createRange();
       range.selectNodeContents(codeEl);

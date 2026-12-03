@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "InfraShape Brno — Kdo cvičí s námi, vidí změnu",
+    "description": "InfraShape Brno — studio v centru Brna. Vakuový trénink InfraShape Horizontal a EMS: hubnutí a formování postavy šetrně ke kloubům, výsledky už po 2 týdnech."
+  },
+  "hero": {
+    "eyebrow": "InfraShape Horizontal • EMS • Brno",
+    "title": "Kdo cvičí s námi,",
+    "accent": "vidí změnu.",
+    "text": "Můžete dál zkoušet vyčerpávající diety a hodiny bezcílného pocení v posilovně, nebo si vybrat cestu, která opravdu funguje. InfraShape Brno přináší špičkovou péči pro každého, kdo se nespokojí s průměrnými výsledky.",
+    "image": "/img/hero.webp",
+    "imageAlt": "Klientka při tréninku v přístroji InfraShape Horizontal"
+  },
+  "reviews": {
+    "score": "4,97",
+    "text": "63 ověřených hodnocení na Reservio",
+    "quotes": [
+      { "text": "Obsluha i stroj na jedničku!", "name": "Natálie" },
+      { "text": "Moc milá obsluha, cvičení podle mých představ.", "name": "Pavlína" }
+    ]
+  },
+  "why": {
+    "eyebrow": "Proč InfraShape",
+    "title": "Hubnutí bez",
+    "accent": "zbytečné dřiny",
+    "paragraphs": [
+      "Trénink trvá 30–60 minut, je šetrný k zádům i kloubům a viditelné výsledky přináší už po 2 týdnech pravidelného cvičení.",
+      "Propojení vakuového tréninku InfraShape Horizontal a EMS vám ukáže, že hubnutí a spalování tuků může být efektivní, rychlé a bez zbytečné dřiny.",
+      "Ať je vaším cílem štíhlejší břicho, zpevněná stehna, nebo se chcete zbavit celulitidy, sestavíme vám individuální plán na míru."
+    ],
+    "facts": [
+      { "value": "30–60", "label": "minut trénink" },
+      { "value": "2", "label": "týdny k prvním výsledkům" },
+      { "value": "0", "label": "zátěže na klouby" }
+    ],
+    "quote": "Každý den se rozhodujete, jak naložíte se svým časem i zdravím. Jsme si toho vědomy a rády vám s tím pomůžeme."
+  },
+  "about": {
+    "eyebrow": "Kdo jsme",
+    "title": "Matka a dcera,",
+    "accent": "jedna vášeň",
+    "paragraphs": [
+      "Jsme matka a dcera, které spojuje láska k pohybu a zdravému životnímu stylu. Společný čas trávíme v posilovně nebo vylepšováním našeho studia.",
+      "V zimě nás najdete na sjezdovkách v rakouských Alpách, v létě se rády opalujeme v Chorvatsku."
+    ],
+    "quote": "Naším cílem je, aby se každá klientka cítila krásně, sebevědomě a odcházela od nás s úsměvem a viditelnými výsledky.",
+    "founderName": "Anna Procházková",
+    "founderRole": "Zakladatelka studia InfraShape Brno",
+    "founderPhoto": "/img/zakladatelka.png",
+    "videoPoster": "/img/nahled.png"
+  },
+  "calculator": {
+    "eyebrow": "Kalkulačka",
+    "title": "Kolik toho",
+    "accent": "spálíte?",
+    "text": "Zadejte svou váhu, délku lekce a počet návštěv týdně — spočítáme orientační výdej energie a přirovnáme ho k běžným aktivitám."
+  },
+  "contact": {
+    "eyebrow": "Kontakt",
+    "title": "Těšíme se",
+    "accent": "na vás",
+    "note": "Prosíme, před objednáním si pečlivě projděte [kontraindikace](/kontraindikace.html) tréninku na přístroji InfraShape Horizontal."
+  }
+}
